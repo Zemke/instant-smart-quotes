@@ -244,11 +244,11 @@ var LANGUAGES = [
     "label": "Dutch",
     "code": "NL",
     "primary": [
-      "„",
+      "“",
       "”"
     ],
     "secondary": [
-      "‚",
+      "‘",
       "’"
     ],
     "replacePrimary": [
